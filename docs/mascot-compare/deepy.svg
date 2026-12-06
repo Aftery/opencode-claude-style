@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="whale" x1="20" y1="20" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ea4ff"/>
+      <stop offset="1" stop-color="#3f6fe0"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 36 C8 24 19 19 31 19 H39 C44 19 48 22 49 26 L58 18 V40 L49 44 C47 51 40 54 32 54 H25 C14 54 8 47 8 36 Z" fill="url(#whale)"/>
+  <path d="M14 38 C20 47 32 49 40 44 C35 50 24 52 17 47 C15 45 14 42 14 38 Z" fill="#eaf1ff" opacity=".88"/>
+  <path d="M30 20 C28 15 30 11 34 10" stroke="#7ea4ff" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="32" cy="7" r="2" fill="#7ea4ff"/>
+  <circle cx="37" cy="5" r="1.4" fill="#7ea4ff"/>
+  <circle cx="22" cy="31" r="2.6" fill="#ffffff"/>
+  <circle cx="22.7" cy="31.4" r="1.2" fill="#14213d"/>
+  <path d="M17 37 Q22 40 28 37" stroke="#23458c" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

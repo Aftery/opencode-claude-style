@@ -1,0 +1,20 @@
+{
+  "name": "claude-style-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code Desktop style themes and settings for OpenCode Desktop",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.1",
+    "effect": "4.1.0",
+    "solid-js": "^1.9.9",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
